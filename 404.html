@@ -3,18 +3,11 @@
 <head>
   <meta charset="utf-8">
   <title>Redirecting…</title>
-  <script>
-    // Preserve the path: truthsoft.dev/<path> -> truthailabs.com/<path>
-    var target = "https://truthailabs.com" + location.pathname + location.search;
-    document.write('<link rel="canonical" href="' + target + '">');
-    document.write('<meta http-equiv="refresh" content="0; url=' + target + '">');
-    window.location.replace(target);
-  </script>
+  <link rel="canonical" href="https://truthailabs.com/">
+  <meta http-equiv="refresh" content="0; url=https://truthailabs.com/">
+  <script>location.replace("https://truthailabs.com/");</script>
 </head>
 <body>
-  <p>Moved to <a id="redirect-link" href="https://truthailabs.com/">truthailabs.com</a>.</p>
-  <script>
-    document.getElementById("redirect-link").href = target;
-  </script>
+  <p>Moved to <a href="https://truthailabs.com/">truthailabs.com</a></p>
 </body>
 </html>
